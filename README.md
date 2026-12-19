@@ -4,7 +4,7 @@ This repository contains my lab work for Computer Engineering Workshop (CE-103).
 
 ## About Me
 
-- **Name:** Mahyar
+- **Name:** ifrah
 - **Program:** BS Computer Engineering
 
 ## Contents
